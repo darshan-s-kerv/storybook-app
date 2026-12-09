@@ -25,3 +25,5 @@ dist-ssr
 
 .context
 AGENTS.md
+*storybook.log
+storybook-static
