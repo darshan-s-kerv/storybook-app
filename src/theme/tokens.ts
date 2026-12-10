@@ -54,8 +54,8 @@ export const radius = {
 
 export const elevation = {
 	none: 'none',
-	raised: '0px 4px 12px rgba(36, 13, 63, 0.12)',
-	overlay: '0px 12px 32px rgba(36, 13, 63, 0.18)'
+	raised: '0px 2px 8px 0px #240d3f1F',
+	overlay: '0px 8px 24px 0px #240d3f33'
 } as const
 
 export const iconSize = 24

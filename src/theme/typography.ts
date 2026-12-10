@@ -4,24 +4,24 @@ import { colors, fontFamilies } from './tokens'
 const display = {
 	fontFamily: fontFamilies.heading,
 	fontWeight: 700,
-	fontSize: '3rem',
-	lineHeight: 1.2,
+	fontSize: '48px',
+	lineHeight: 1.45,
 	color: colors.purpleShade
 }
 
 const sectionHeading = {
 	fontFamily: fontFamilies.heading,
 	fontWeight: 700,
-	fontSize: '1.75rem',
-	lineHeight: 1.3,
+	fontSize: '28px',
+	lineHeight: 1.45,
 	color: colors.purpleShade
 }
 
 const label = {
 	fontFamily: fontFamilies.body,
 	fontWeight: 600,
-	fontSize: '0.875rem',
-	lineHeight: 1.5
+	fontSize: '14px',
+	lineHeight: 1.45
 }
 
 export const typography: TypographyVariantsOptions = {
