@@ -1,0 +1,10 @@
+@import 'tailwindcss';
+
+@theme {
+	--color-primary: var(--color-violet-500);
+	--color-primary-foreground: var(--color-white);
+	--color-secondary: var(--color-gray-400);
+	--color-secondary-foreground: var(--color-black);
+	--color-muted: var(--color-gray-200);
+	--color-muted-foreground: var(--color-black);
+}

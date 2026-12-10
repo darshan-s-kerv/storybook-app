@@ -1,5 +1,6 @@
 import { definePreview } from '@storybook/react-vite'
 import { AppThemeProvider } from '../src/theme/AppThemeProvider'
+import '../src/index.css'
 
 export default definePreview({
 	addons: [],
