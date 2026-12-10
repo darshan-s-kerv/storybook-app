@@ -2,7 +2,7 @@ import type { Components, Theme } from '@mui/material/styles'
 import { buttonClasses } from '@mui/material/Button'
 import { colors, elevation, iconSize, interactionColors, radius } from './tokens'
 
-const focusRing = `0 0 0 2px ${colors.white}, 0 0 0 4px ${colors.aquaHue}`
+const focusRing = `0 0 0 4px ${colors.aquaHue}`
 
 export const components: Components<Theme> = {
 	MuiCssBaseline: {
